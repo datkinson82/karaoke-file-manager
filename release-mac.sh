@@ -50,3 +50,6 @@ else
 fi
 echo "App: $PWD/$APP"
 echo "DMG: $PWD/$DMG"
+# The release asset: a fixed name so .../releases/latest/download/KaraokeFileManager-mac.dmg always works.
+cp "$DMG" dist/KaraokeFileManager-mac.dmg
+echo "Upload: gh release create v$VERSION dist/KaraokeFileManager-mac.dmg"

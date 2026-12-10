@@ -1,0 +1,23 @@
+[package]
+name = "karaoke-file-manager"
+version = "0.1.0"
+edition = "2021"
+description = "Organise a karaoke library (MP3+G, ZIP, MP4): find duplicates, rename and move files safely, with undo."
+license = "MIT"
+repository = "https://github.com/datkinson82/karaoke-file-manager"
+
+[dependencies]
+eframe = { version = "0.36", default-features = false, features = ["default_fonts", "wgpu", "persistence"] }
+egui_extras = { version = "0.36", default-features = false }
+rfd = "0.17"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+libc = "0.2"
+lofty = "0.25.4"
+zip = { version = "8.6.0", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+regex = "1.12"
+unicode-normalization = "0.1.24"
+trash = "5"
+
+[dev-dependencies]
+tempfile = "3"
